@@ -1,216 +1,148 @@
-<!doctype html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
+
+
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>hau.ruck · 3.eck seeu = 27</title>
+<title>Index, Dach, Zoom</title>
 <style>
-  :root{
-    --paper:#f4f1e8; --ink:#171713; --muted:#6b675c;
-    --soft:#e7e1d2; --line:#171713; --accent:#1d5c3f; --halt:#b3261e;
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);
-       font:15px/1.55 ui-monospace,Consolas,monospace;padding:20px}
-  main{max-width:720px;margin:auto}
-  h1{margin:0 0 2px}
-  h2{font-size:.75em;text-transform:uppercase;letter-spacing:.22em;
-     color:var(--muted);margin:0 0 12px}
-  section{border-top:2px solid var(--line);padding:20px 0;margin:0}
-  button,input{font:inherit;padding:10px;border:2px solid var(--line);
-               background:transparent;color:inherit;cursor:pointer}
-  button:focus-visible,input:focus-visible{outline:2px solid var(--accent)}
-  button:disabled{opacity:.35;cursor:not-allowed}
-  button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
-  .grid button{border-width:0 2px 2px 0}
-  #gate{display:flex;flex-wrap:wrap;gap:8px}
-  #gate button{width:48px;height:48px;font-weight:700}
-  #gate button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-  #status{margin:0 0 12px;font-weight:700}
-  #status.halt{color:var(--halt)}
-  pre{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--muted);
-      margin:12px 0 0}
-  .big{font-size:clamp(1.3rem,6vw,2rem);font-weight:700;line-height:1.1}
-  a{color:var(--accent);font-weight:700}
-</style>
-</head>
-<body>
-<main>
-  <p style="font-size:.75em;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)">
-    iki1uc / 3.eck · Public
-  </p>
-  <h1>hau.ruck</h1>
-  <p class="big">3.eck seeu = 27 = ALL EYE 360°</p>
-  <p>du kommst nicht hier rein. du fällst rein.</p>
-
-  <!-- GATE -->
-  <section>
-    <div style="border:2px solid var(--line);background:var(--ink);
-                color:var(--paper);padding:22px;text-align:center">
-      <p style="font-size:2.6rem;margin:0">●</p>
-      <p style="margin:12px 0 0">schwarzes loch ↓ ? ? ? ? ? ? ↑ portal nicht fest.<br>
-        raus ist nicht da wo rein war. such nicht die tür. die tür sucht dich.</p>
-      <div id="gate" style="justify-content:center;margin-top:16px"
-           role="group" aria-label="gate"></div>
-      <p id="gateMsg" aria-live="polite" style="margin:14px 0 0"></p>
-    </div>
-  </section>
-
-  <!-- NC ROLE -->
-  <section>
-    <h2>NC ROLE · name = function</h2>
-    <p id="status" role="status">Lauf 1 · Zug 0 · AKTIV</p>
-
-    <div class="grid" id="roles"></div>
-    <p id="roleMsg" aria-live="polite" style="margin:12px 0 0"></p>
-
-    <label style="display:block;margin:22px 0 8px;font-size:.75em;
-                  text-transform:uppercase;letter-spacing:.22em;color:var(--muted)">
-      Station-ID
-    </label>
-    <input id="station" value="13;02,02" maxlength="32" style="width:100%">
-    <p style="font-size:.75em;color:var(--muted)">Format: 13;02,02</p>
-
-    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px">
-      <button id="step" style="background:var(--accent);color:#fff;border-color:var(--accent)">
-        1 Schritt</button>
-      <button id="halt" style="background:var(--halt);color:#fff;border-color:var(--halt)">
-        HALT</button>
-      <button id="newrun">Neuer Lauf</button>
-      <button id="export">Export JSON</button>
-    </div>
-  </section>
-
-  <!-- ZEUGE -->
-  <section>
-    <h2>Zeuge · {run,turn,kind,detail,at}</h2>
-    <pre id="log">Noch kein Zeuge</pre>
-  </section>
-
-  <!-- WORTE -->
-  <section>
-    <h2>Worte</h2>
-    <p>wer zieht, bricht. wer trägt, hält.<br>
-       729 trägt 810 zieht wähl weiss. oder fall schwarz.</p>
-    <p class="big">3 9 81 27 729 756</p>
-    <p>zahlen, keine erklärung zauber 6. mehr steht hier nicht.</p>
-    <p>atme wenn du leben willst</p>
-    <p>l iki l 1 l uc l</p>
-    <p>wo — zwei orte. zwei zeugen. selbe tür. anderes portal.</p>
-    <ul>
-      <li><a href="https://iki1uc.github.io/seeu/" target="_blank" rel="noopener">iki1uc.github.io/seeu</a></li>
-      <li><a href="https://sourceforge.net/projects/seeu/" target="_blank" rel="noopener">sourceforge · seeu</a></li>
-      <li><a href="https://sourceforge.net/projects/atomlar/" target="_blank" rel="noopener">sourceforge · atomlar</a></li>
-      <li><a href="https://sourceforge.net/projects/toolomat/" target="_blank" rel="noopener">sourceforge · toolomat</a></li>
-    </ul>
-    <p style="font-size:.75em;color:var(--muted)">©iki1uc wieimmer · discord wieimmer</p>
-  </section>
-</main>
-
+:root{--paper:#f3efe4;--ink:#1a1610;--soft:#5c5546;--red:#cf3717;--redsoft:#f6ddd2;--ok:#1c7042;--oksoft:#d9ead9;--warn:#f3e3b8;--surf:#fbf8ef}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Georgia,serif;background:var(--paper);color:var(--ink)}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}.wrap{max-width:72rem;margin:auto;padding:0 1rem 3rem}
+header{position:sticky;top:0;background:var(--paper);border-bottom:2px solid var(--ink);padding:.6rem 1rem;display:flex;justify-content:space-between;font-weight:700;letter-spacing:.15em;font-size:.75rem}
+.badge{border:2px solid var(--ink);padding:.2rem .6rem}.badge.ok{background:var(--oksoft);color:var(--ok)}.badge.no{background:var(--redsoft);color:var(--red)}
+h1{font-size:clamp(2rem,7vw,4rem);padding-top:1.5rem}.lede{color:var(--soft);margin:.7rem 0 2rem;max-width:42rem}
+.grid{display:grid;gap:1.2rem}@media(min-width:1024px){.grid{grid-template-columns:repeat(12,1fr)}.c3{grid-column:span 3}.c5{grid-column:span 5}.c4{grid-column:span 4}.c7{grid-column:span 7}}
+h2{font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:.5rem}
+.panel{border:2px solid var(--ink);background:var(--surf);padding:1rem;box-shadow:6px 6px 0 var(--ink)}
+.dark{border:2px solid var(--ink);background:var(--ink);color:var(--paper);padding:1rem;box-shadow:6px 6px 0 #eae3d0}
+button{font:inherit;color:inherit;background:var(--surf);border:2px solid var(--ink);cursor:pointer}
+.idx{list-style:none}.idx button{width:100%;display:flex;justify-content:space-between;gap:.7rem;padding:.7rem .5rem;border:0;border-bottom:1px solid #eae3d0;text-align:left;background:none}
+.idx button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);margin:.5rem 0 1rem}.seg button{padding:.7rem}.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.seg b{display:block;font-size:1.5rem}.seg span{font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.sup{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.5rem 0 1rem}.sup button{padding:.7rem}.sup button[aria-pressed=true]{background:var(--oksoft)}
+.sup b{display:block;font-size:1.5rem}.lbl{font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+.valve{width:100%;display:flex;justify-content:space-between;padding:.8rem 1rem;background:var(--warn)}.valve[aria-pressed=true]{background:var(--oksoft)}
+.status{margin-top:1rem;border:2px dashed var(--red);background:var(--redsoft);color:var(--red);padding:.6rem;font-weight:700}.status.ok{border-color:var(--ok);background:var(--oksoft);color:var(--ok)}
+.pump{width:100%;margin-top:.7rem;background:var(--red);color:#fff;padding:1rem;font-weight:700;letter-spacing:.18em;box-shadow:5px 5px 0 var(--ink)}
+@keyframes puls{0%,100%{opacity:1}50%{opacity:.55}}
+.pump.ready{animation:puls 1.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.pump.ready{animation:none}}
+.bar{height:1rem;border:2px solid var(--ink);margin-top:.4rem}.bar i{display:block;height:100%;background:var(--ok);transition:width .5s}
+.zeuge ol{list-style:none;margin-top:1rem;display:flex;flex-direction:column;gap:.5rem;max-height:26rem;overflow:auto}
+.zeuge li{border-left:4px solid var(--red);background:rgba(255,255,255,.1);padding:.6rem}.zeuge li.ok{border-color:var(--ok)}
+.meta{display:block;font-size:11px;opacity:.6}.empty{margin-top:1rem;border:1px dashed #888;padding:1rem;opacity:.8}
+.sym{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem;margin-top:1rem}.sym button{padding:.8rem .2rem}.sym b{display:block;font-size:2rem}
+.sym button[aria-pressed=true]{background:var(--ink);color:var(--paper)}.sym button.pct[aria-pressed=true]{background:var(--red);color:#fff}
+.read{margin-top:.7rem;border:2px solid var(--ink);background:var(--surf);padding:1rem}.read.pct{background:var(--redsoft)}
+.read .head{font-size:2.2rem;font-weight:700}.unknown{color:var(--red)}
+.tri{margin-top:1.2rem}.tri input[type=range]{width:100%;accent-color:var(--red)}
+.stage{min-height:12rem;border:2px dashed var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;margin-top:.7rem}
+.glyph{font-weight:700;line-height:1}.glyph.pct{color:var(--red)}
+footer{margin-top:2rem;border-top:2px solid var(--ink);padding-top:1rem;font-size:.75rem;text-transform:uppercase;color:var(--soft);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+kbd{border:1px solid var(--ink);padding:0 .3rem;background:#fff}
+</style></head><body>
+<header><span>SAUBERE EDITION</span><span class="badge" id="badge">PUMPE: —</span></header>
+<main class="wrap"><h1>Index, Dach, Zoom</h1>
+<p class="lede">Schalter setzen, Ventil öffnen, Pumpe versuchen — der Zeuge schreibt jeden Versuch mit, auch den gesperrten.<br>
+Tastatur: <kbd>H</kbd><kbd>B</kbd><kbd>T</kbd> · <kbd>Q</kbd><kbd>D</kbd><kbd>F</kbd> · <kbd>V</kbd> Ventil · <kbd>P</kbd> Pumpe · <kbd>R</kbd> Reset</p>
+<div class="grid">
+<section class="c3"><h2>01 · Index</h2><ul class="idx" id="index"></ul>
+<button id="reset" style="margin-top:1rem;padding:.5rem .8rem">↺ Zurücksetzen (R)</button></section>
+<section class="c5 panel" id="steuerung"><h2>Steuerung</h2>
+<p class="lbl" style="margin-top:1rem">Ausrichtung H/B/T</p><div class="seg" id="orient"></div>
+<p class="lbl">Versorgung Q/D/F</p><div class="sup" id="supply"></div>
+<button class="valve" id="valve" aria-pressed="false"><b>Ventil (V)</b><span id="vact" class="mono"></span></button>
+<div class="status mono" id="status"></div>
+<button class="pump mono" id="pump">Pumpe versuchen (P)</button>
+<p class="lbl" style="margin-top:1rem">Füllstand <span id="lvlt"></span></p><div class="bar"><i id="lvlb"></i></div></section>
+<section class="c4 dark zeuge" id="zeuge"><h2 style="border:0;color:var(--paper)">Zeuge</h2>
+<p style="opacity:.75;margin-top:.5rem">Jeder Versuch wird eingetragen — auch der gesperrte, mit Grund. ADD, never DELETE.</p><div id="zbody"></div></section>
+</div>
+<div class="grid" style="margin-top:2.5rem">
+<section class="c7" id="dach"><h2>02 · Dach</h2>
+<svg viewBox="0 0 600 70" style="width:100%;margin-top:1rem"><polyline points="10,62 300,8 590,62" fill="none" stroke="#1a1610" stroke-width="4"/><line x1="10" y1="62" x2="590" y2="62" stroke="#1a1610" stroke-dasharray="7 6"/></svg>
+<div class="sym" id="sym"></div><div class="read" id="read"></div>
+<div class="panel tri" id="dreieck"><h2 style="border:0">Dreieck-Box · ° ² ³ §</h2><p class="mono" style="color:var(--soft)">c² = a² + b²</p>
+<label>Seite a <input type="number" id="ina" min="1" max="20" step="0.5" value="3"></label><input type="range" id="rnga" min="1" max="20" step="0.5" value="3">
+<label>Seite b <input type="number" id="inb" min="1" max="20" step="0.5" value="4"></label><input type="range" id="rngb" min="1" max="20" step="0.5" value="4">
+<p class="mono" id="triout"></p></div></section>
+<section class="c5 panel" id="zoom"><h2>03 · Zoom</h2>
+<input type="range" id="zrange" min="1" max="4" step="0.5" value="2" style="width:100%;margin-top:1rem;accent-color:var(--red)">
+<div class="stage"><span class="glyph" id="zglyph">%</span><span class="mono unknown" id="zunk" hidden>UNKNOWN</span></div>
+<p id="zname" style="font-size:1.25rem;font-weight:700;margin-top:1rem"></p><p id="znote" style="color:var(--soft)"></p></section>
+</div>
+<footer><span>Nur Index + Dach + Zoom</span><span>% = UNKNOWN · Zeuge schreibt mit</span></footer></main>
 <script>
-'use strict';
-
-const $ = id => document.getElementById(id);
-
-/* ---------- GATE: H B T Q D F ---------- */
-const GATE = ['H','B','T','Q','D','F'];
-const gateHit = new Set();
-
-function renderGate(){
-  $('gateMsg').textContent = gateHit.size === 6
-    ? 'sechs gedrückt. immer noch kein schlüssel.'
-    : gateHit.size > 0
-      ? [...gateHit].join(' ') + ' — wer fragt welcher, steht noch draussen.'
-      : 'wer fragt welcher, steht noch draussen.';
-}
-
-for(const L of GATE){
-  const b = document.createElement('button');
-  b.type = 'button'; b.textContent = L;
-  b.setAttribute('aria-pressed','false');
-  b.addEventListener('click', () => {
-    gateHit.has(L) ? gateHit.delete(L) : gateHit.add(L);
-    b.setAttribute('aria-pressed', String(gateHit.has(L)));
-    renderGate();
-  });
-  $('gate').append(b);
-}
-renderGate();
-
-/* ---------- NC ROLE ---------- */
-const ROLES = Object.freeze({
-  open:'Startdaten anzeigen', my:'Rolle der Station anzeigen',
-  tor:'Tor nur bei gültiger Station öffnen', case:'Schritt 0 bis 8 prüfen',
-  veridet:'Stations-ID prüfen', zeuge:'Jeden gültigen Zug protokollieren'
-});
-
-let role = 'open', run = 1, turn = 0, halted = false;
-const history = [];
-
-const validId = s => /^\d{1,3};\d{2},\d{2}$/.test(s);
-
-function record(kind, detail){
-  history.push({run, turn, kind, detail, at:new Date().toISOString()});
-  render();
-}
-
+"use strict";
+var state={orient:"H",q:true,d:true,f:false,valve:false,level:0,pumping:false,focus:"%",zoom:2,a:3,b:4,log:[],seq:1};
+var ORIENT=[{id:"H",name:"Hoch"},{id:"B",name:"Breit"},{id:"T",name:"Tief"}];
+var SUPPLY=[{id:"Q",name:"Quelle",key:"q"},{id:"D",name:"Druck",key:"d"},{id:"F",name:"Fluss",key:"f"}];
+var SYMS=["%","°","²","³","§"];
+var INFO={"%":{t:"Prozent",x:"UNKNOWN — keine Zahl, keine wirksam/roh-Rechnung."},"°":{t:"Grad",x:"Winkelmaß, in der Dreieck-Box, getrennt vom %."},"²":{t:"Quadrat",x:"Zweite Potenz, getrennt vom %."},"³":{t:"Kubik",x:"Dritte Potenz, ° ² ³ §-Bereich."},"§":{t:"Paragraph",x:"Abschnitt und Regel, ° ² ³ §-Bereich."}};
+var GLYPH={HBT:"H/B/T",QDF:"Q/D/F",VENTIL:"Ventil",PUMPE:"Pumpe",ZEUGE:"Zeuge",DREIECK:"△","%":"%","°":"°","²":"²","³":"³","§":"§"};
+var NAME={HBT:"Ausrichtung",QDF:"Versorgung",VENTIL:"Ventil",PUMPE:"Pumpe",ZEUGE:"Zeuge",DREIECK:"Dreieck-Box","%":"Prozent","°":"Grad","²":"Quadrat","³":"Kubik","§":"Paragraph"};
+function $(i){return document.getElementById(i)} function de(n){return Number(n).toLocaleString("de-DE",{maximumFractionDigits:2})}
+function logEntry(ok,text){state.log.unshift({id:state.seq++,ok:ok,text:text,time:new Date().toLocaleTimeString("de-DE")})}
+function blockers(){var b=[];if(!state.valve)b.push("Ventil ist zu");if(!state.q)b.push("Q (Quelle) ist aus");if(!state.d)b.push("D (Druck) ist aus");if(!state.f)b.push("F (Fluss) ist aus");return b}
+function ready(){return blockers().length===0}
+function pumpText(){return state.pumping?"LÄUFT — Füllstand "+state.level+" von 100":ready()?"BEREIT — alle Bedingungen erfüllt":"GESPERRT — "+blockers()[0]}
+function hyp(){return Math.sqrt(state.a*state.a+state.b*state.b)}
+function setOrient(id){state.orient=id;state.focus="HBT";render()}
+function setSupply(k){state[k]=!state[k];state.pumping=false;state.focus="QDF";render()}
+function toggleValve(){state.valve=!state.valve;state.pumping=false;state.focus="VENTIL";render()}
+function pumpTry(){state.focus="PUMPE";if(!ready()){state.pumping=false;logEntry(false,"Pumpen versucht: NEIN — "+blockers()[0]);render();return}
+state.level=Math.min(100,state.level+25);state.pumping=true;logEntry(true,"Pumpen versucht: JA — läuft, Füllstand "+state.level+" von 100");render()}
+function reset(){state.orient="H";state.q=true;state.d=true;state.f=false;state.valve=false;state.level=0;state.pumping=false;state.focus="%";render()}
+function note(){switch(state.focus){case"HBT":return"Aktuell: "+state.orient;case"QDF":return"Q "+(state.q?"an":"aus")+" · D "+(state.d?"an":"aus")+" · F "+(state.f?"an":"aus");
+case"VENTIL":return state.valve?"Offen — Weg frei":"Zu — Pumpe gesperrt";case"PUMPE":return pumpText();
+case"ZEUGE":return state.log.length?"Letzter Eintrag: "+state.log[0].text:"Noch kein Eintrag";
+case"DREIECK":return"a = "+de(state.a)+" · b = "+de(state.b)+" · c = "+de(hyp());
+case"%":return"UNKNOWN — keine Zahl an diesem Zeichen";default:return INFO[state.focus].x}}
 function render(){
-  $('status').textContent =
-    `Lauf ${run} · Zug ${turn} · ${halted ? 'HALT' : 'AKTIV'}`;
-  $('status').classList.toggle('halt', halted);
-  $('log').textContent = history.length
-    ? history.map(x => `${x.run}/${x.turn} ${x.kind}: ${x.detail}`).join('\n')
-    : 'Noch kein Zeuge';
-  $('step').disabled = halted;
+var ok=ready();$("badge").textContent="PUMPE: "+(state.pumping?"LÄUFT":ok?"BEREIT":"GESPERRT");$("badge").className="badge "+(state.pumping||ok?"ok":"no");
+var items=[["HBT","H / B / T — Ausrichtung",state.orient,"steuerung"],["QDF","Q / D / F — Versorgung",(state.q?"Q":"–")+" "+(state.d?"D":"–")+" "+(state.f?"F":"–"),"steuerung"],
+["VENTIL","Ventil",state.valve?"OFFEN":"ZU","steuerung"],["PUMPE","Pumpe",state.pumping?"LÄUFT":ok?"BEREIT":"GESPERRT","steuerung"],
+["ZEUGE","Zeuge",state.log.length+" Einträge","zeuge"],["%","% — Prozent","UNKNOWN","dach"],["DREIECK","° ² ³ § — Dreieck-Box","c = "+de(hyp()),"dreieck"]];
+$("index").innerHTML="";items.forEach(function(it){var li=document.createElement("li"),b=document.createElement("button");
+b.setAttribute("aria-pressed",state.focus===it[0]);b.innerHTML="<span>"+it[1]+"</span><b class='mono'>"+it[2]+"</b>";
+b.onclick=function(){state.focus=it[0];render();$(it[3]).scrollIntoView({behavior:"smooth"})};li.appendChild(b);$("index").appendChild(li)});
+$("orient").innerHTML="";ORIENT.forEach(function(o){var b=document.createElement("button");b.setAttribute("aria-pressed",state.orient===o.id);
+b.innerHTML="<b>"+o.id+"</b><span>"+o.name+"</span>";b.onclick=function(){setOrient(o.id)};$("orient").appendChild(b)});
+$("supply").innerHTML="";SUPPLY.forEach(function(s){var b=document.createElement("button");b.setAttribute("aria-pressed",!!state[s.key]);
+b.innerHTML="<b>"+s.id+"</b><span>"+s.name+" · "+(state[s.key]?"AN":"AUS")+"</span>";b.onclick=function(){setSupply(s.key)};$("supply").appendChild(b)});
+$("valve").setAttribute("aria-pressed",state.valve);$("vact").textContent=state.valve?"OFFEN":"ZU — tippen zum Öffnen";
+$("pump").className="pump mono"+(ok&&!state.pumping?" ready":"");
+$("status").textContent=pumpText();$("status").className="status mono"+(state.pumping||ok?" ok":"");
+$("lvlt").textContent=state.level+" / 100";$("lvlb").style.width=state.level+"%";
+$("zbody").innerHTML=state.log.length?"<ol>"+state.log.map(function(e){return"<li class='"+(e.ok?"ok":"")+"'>"+(e.ok?"✓ ":"⊘ ")+e.text+"<span class='meta mono'>Nr. "+e.id+" · "+e.time+"</span></li>"}).join("")+"</ol>":"<p class='empty'>Noch kein Versuch.</p>";
+$("sym").innerHTML="";SYMS.forEach(function(s){var b=document.createElement("button");if(s==="%")b.className="pct";b.setAttribute("aria-pressed",state.focus===s);
+b.innerHTML="<b>"+s+"</b><span>"+(s==="%"?"UNKNOWN":INFO[s].t)+"</span>";b.onclick=function(){state.focus=s;render()};$("sym").appendChild(b)});
+var isSym=SYMS.indexOf(state.focus)!==-1;$("read").className="read"+(state.focus==="%"?" pct":"");
+$("read").innerHTML=(state.focus==="%"||!isSym)?"<p class='head'>% = <span class='unknown'>UNKNOWN</span></p><p>Keine Zahl, keine wirksam/roh-Rechnung. Gerechnet wird nur in der Dreieck-Box.</p>"
+:"<p class='head'>"+state.focus+" "+INFO[state.focus].t+"</p><p>"+INFO[state.focus].x+"</p>";
+$("ina").value=state.a;$("rnga").value=state.a;$("inb").value=state.b;$("rngb").value=state.b;
+$("triout").textContent="c = "+de(hyp())+" · Fläche = "+de(state.a*state.b/2)+" · α = "+de(Math.atan2(state.b,state.a)*180/Math.PI)+"°";
+$("zglyph").textContent=GLYPH[state.focus];$("zglyph").className="glyph"+(state.focus==="%"?" pct":"");
+$("zglyph").style.fontSize="clamp(2rem,"+(state.zoom*9)+"vw,"+(state.zoom*4.2)+"rem)";
+$("zunk").hidden=state.focus!=="%";$("zrange").value=state.zoom;$("zname").textContent=NAME[state.focus];$("znote").textContent=note();
 }
-
-function setRole(name){
-  role = name;
-  $('roleMsg').textContent = name + ' = ' + ROLES[name];
-  document.querySelectorAll('#roles button').forEach(b =>
-    b.setAttribute('aria-pressed', String(b.dataset.role === name)));
-}
-
-for(const name of Object.keys(ROLES)){
-  const b = document.createElement('button');
-  b.type = 'button'; b.dataset.role = name; b.textContent = name;
-  b.style.borderWidth = '0 2px 2px 0';
-  b.style.padding = '16px 12px';
-  b.style.textAlign = 'left';
-  b.addEventListener('click', () => setRole(name));
-  $('roles').append(b);
-}
-setRole(role);
-
-$('step').addEventListener('click', () => {
-  if(halted) return;
-  const id = $('station').value.trim();
-  if(!validId(id)){ $('status').textContent = 'UNKNOWN · Station-ID ungültig, kein Zug'; return; }
-  turn++;
-  record('SCHRITT', `${id} · ${role}`);
+$("reset").onclick=reset;$("valve").onclick=toggleValve;$("pump").onclick=pumpTry;
+$("zrange").oninput=function(e){state.zoom=Number(e.target.value);render()};
+function side(k,v){v=Math.min(20,Math.max(1,Number(v)));if(isFinite(v)){state[k]=v;state.focus="DREIECK";render()}}
+$("ina").onchange=function(e){side("a",e.target.value)};$("rnga").oninput=function(e){side("a",e.target.value)};
+$("inb").onchange=function(e){side("b",e.target.value)};$("rngb").oninput=function(e){side("b",e.target.value)};
+/* ---------- Tastatur: H B T · Q D F ---------- */
+document.addEventListener("keydown",function(e){
+  if(e.target.tagName==="INPUT")return;
+  var k=e.key.toUpperCase();
+  if(k==="H"||k==="B"||k==="T"){setOrient(k);return}
+  if(k==="Q"){setSupply("q");return}
+  if(k==="D"){setSupply("d");return}
+  if(k==="F"){setSupply("f");return}
+  if(k==="V"){toggleValve();return}
+  if(k==="P"){pumpTry();return}
+  if(k==="R"){reset();return}
 });
-
-$('halt').addEventListener('click', () => {
-  if(halted) return;
-  halted = true; record('HALT','ZIEL');
-});
-
-$('newrun').addEventListener('click', () => {
-  run++; turn = 0; halted = false; record('START','Neuer Lauf');
-});
-
-$('export').addEventListener('click', () => {
-  const blob = new Blob(
-    [JSON.stringify({format:'NC ROLE/1', history}, null, 2)],
-    {type:'application/json'});
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url; a.download = 'hau-ruck-zeuge.json'; a.click();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-});
-
 render();
-</script>
-</body>
-</html>
+</script></body></html>
