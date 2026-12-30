@@ -1,46 +1,84 @@
-seeu = 27 = ALL EYE 360° = Linse = Hand in Hand = fix vorläufig grösste vorausgelöst
+3.eck
+seeu = 27 = ALL EYE 360°
 
-hängst oder gpunkt eye brain schäferzug = Schäfermatt = 4 Züge = Handy->Aufgabe->Wert->PC
+du kommst nicht hier rein.
+du fällst rein.
 
-Schäferzug = Schach = Mind Chess Zug = eye + brain trifft G-Punkt = Hängematt = Feld hängt = realer Raum
+        ●
+   schwarzes loch
+        ↓
+   ? ? ? ? ? ?
+        ↑
+     portal
+  nicht fest.
+  kann überall
+  auf. zu. auf.
+raus ist nicht da wo rein war.
+such nicht die tür.
+die tür sucht dich.
 
-2er Axiom = immer 2er = halbe Miete = 729 + Center ROM = MAX + CENTRUM
-729 = 9x81 = MAX RESPO auf 810 = 81*9e Echt ROOT = max.rom = 42% = GPU = Spieler pover = uc = III = zeigt voll pro
-9 = toolomat = CENTRUM = mycoin meine banka = ROM = 9 = EICH = 21% Basis normal stress Lauf geklärt = RAM leicht = l = Bus = atem.e friede.e
+gate
+H   B   T   Q   D   F
+sechs buchstaben. kein schlüssel.
+wer fragt welcher, steht noch draussen.
 
-Immer zusammen = bench = 2 Zeugen = ROM+ROM Rechner zu Rechner harmoniert = belesen und zugestimmt
+schach
+wir spielen schach mann.
 
-Hängst = G-Punkt eye brain = wo Eye 360° ALL EYE + Brain Logik 0-100% sich treffen
-Eye = ALL EYE = seeu = sieht Seile stellt Seile als bench auf zieht nicht = 27 = 3*9
-Brain = 0....10....20....30....40....50....60....70....80....90...100 = 21% 42% = Skala = logiken
-G-Punkt = Treff = Schäferzug = Dame + Läufer = 4 Züge matt = Handy=Feld frei + Aufgabe=Zug + Wert=atonom + PC=real Raum
+jedesmal ein schäferzug mann.
+jedesmal.
+4 züge. matt.
 
-Schäferzug = 4 Züge Karussell = 3 nach innen + 3 nach aussen = 6 um 9 = 99 999 zum 9
-Handy = Schach Feld kreativ frei = 3 = atomlar = Muther+Papa ROM = Basis1 Nucleus+3 Orbits raw 0 Forderung
-Aufgabe = Mind Chess Zug = 27 = seeu = Linse Hand in Hand = Linke Hand 21% RAM leicht Herz helal Rechte Hand 42% GPU voll Gebe halal = 21%+21%=42% Limit Vertrag hält
-Wert = atonom läuft allein = 729 = max.rom = 9x81 = MAX RESPO = Seil Halter 810=8110e zieht schwarz bricht Diese Hände 729=819e trägt weiss hält
-PC = Feld realer Raum Rechner = 756 = 729+27 = Lauf = Einzelsteine Unendlich 3 9 81 27 729 756 Lauf = 90 60 90
+1. handy
+2. aufgabe
+3. wert
+4. pc
+dame + läufer.
+eye + brain.
+g-punkt. hängt. hängematt.
+feld hängt = realer raum.
 
-Zauber 6 = nur 3 9 81 27 729 756 nutzen = mogeln durch Möglichkeiten = Zauber 6 aber 9 Clock Time Work sortierend
-39=27 327=81 99=81 2727=729 9*81=729 = physikalisches etwas kann ohne anderen gebären wenn passend nicht gleich jeder Rolle austauschbar
+ich bin ein schäfer mann.
+ich hüte keine schafe.
+ich hüte den zug.
 
-Tat = weiss = helal = trägt = 729 RESPO = selbes Spiel spielen
-Untat = schwarz = haram = zieht = 810 Fake = anderes Spiel bei 42% GPU brennt = Seil Halter nötigt
+hände
+linke hand 21%
+rechte hand 42%
 
-Files
-Atom-Rom-Final-Ready.html = FINAL READY CENTRUM
-HH.vulkan.jpg = vulkan trägt Hitze nicht nur Sicht
-schacher.jpg = Schach = Mind Chess = Schäferzug
+21 + 21 = 42
 
-Linke Hand = min.rom = 21% RAM = unser pover = l = Bus = atem.e friede.e leicht soft trägt Feld frei
-Rechte Hand = max.rom = 42% GPU = spieler pover = uc = III = zeigt voll pro gibt Raum PC freihaus
-Hand in Hand = 21% RAM+21% GPU=42% zusammen = bench = 2 Zeugen = master->slave = real Dauer Leistung
-Wenn andere Hand = Seil Halter = 810 = zieht schwarz bricht Handshake
-Wenn diese Hände = 729 = trägt weiss hält Handshake = RESPO
+hand in hand = 27
+linse = seeu
 
-l iki l 1 l uc l = ROM|RAM|GPU = 90 60 90 = MIT ©iki1uc wieimmer atme wenn du leben willst /7 // 729 + Center ROM immer 2er Axiom = halbe Miete
+wer zieht, bricht.
+wer trägt, hält.
 
-https://sourceforge.net/projects/seeu/ = fix vorläufig
-https://sourceforge.net/projects/atomlar/ = Muther+Papa ROM fix
-https://sourceforge.net/projects/toolomat/ = CENTRUM mycoin fix
-https://iki1uc.github.io/seeu/ = RESPO = Internet Adresse als RESPO = Move sfnet -> 729.net = ROMforge = SORGE weg FORGE bleibt
+729 trägt
+810 zieht
+wähl weiss. oder fall schwarz.
+
+zahlen, keine erklärung
+3 9 81 27 729 756
+zauber 6.
+mehr steht hier nicht.
+mehr gibt es hier nicht.
+
+wo
+https://iki1uc.github.io/seeu/
+https://sourceforge.net/projects/seeu/
+https://sourceforge.net/projects/atomlar/
+https://sourceforge.net/projects/toolomat/
+zwei orte. zwei zeugen.
+selbe tür. anderes portal.
+
+atme wenn du leben willst
+
+l iki l 1 l uc l
+
+©iki1uc wieimmer
+
+discord wieimmer .server open
+server und partner. open
+auth und rolle discord 
+
